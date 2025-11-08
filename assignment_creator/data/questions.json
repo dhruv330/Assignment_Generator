@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Define a variable in Python and give an example.",
+    "difficulty": "easy",
+    "topic": "python-basics"
+  },
+  {
+    "id": 2,
+    "text": "Explain the difference between list and tuple with examples.",
+    "difficulty": "easy",
+    "topic": "python-basics"
+  },
+  {
+    "id": 3,
+    "text": "Write a function to compute the factorial of a number.",
+    "difficulty": "medium",
+    "topic": "functions"
+  },
+  {
+    "id": 4,
+    "text": "What is list comprehension? Create one example to square numbers 1..10.",
+    "difficulty": "medium",
+    "topic": "collections"
+  },
+  {
+    "id": 5,
+    "text": "Explain OOP pillars and give a short Python example for inheritance.",
+    "difficulty": "hard",
+    "topic": "oop"
+  },
+  {
+    "id": 6,
+    "text": "What are decorators in Python? Write a simple timing decorator.",
+    "difficulty": "hard",
+    "topic": "advanced"
+  },
+  {
+    "id": 7,
+    "text": "Convert a given string to title case without using str.title().",
+    "difficulty": "medium",
+    "topic": "strings"
+  },
+  {
+    "id": 8,
+    "text": "Describe exception handling with try/except/else/finally.",
+    "difficulty": "easy",
+    "topic": "exceptions"
+  },
+  {
+    "id": 9,
+    "text": "Design a simple class `BankAccount` with deposit/withdraw methods.",
+    "difficulty": "medium",
+    "topic": "oop"
+  },
+  {
+    "id": 10,
+    "text": "What is a generator? Implement a generator for Fibonacci numbers.",
+    "difficulty": "hard",
+    "topic": "iterators"
+  }
+]
